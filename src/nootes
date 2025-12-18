@@ -1,0 +1,13 @@
+--memo
+
+
+*memo is use to stop unnecessary reredndering of component suntil desired
+
+*in our examplple we we change the adress we donot want to display it but unnesseary DisplayData component kept running as dispected by console.log("address-->")
+
+*solution is using "memo"
+*we wrap the component with memo keyword nad round brackets and it is returned in a variable
+
+*now the Display function will run only when there is change in name which is pass as prop 
+
+*if the adress is passed as prop as well then it will rerender in every address change as well
